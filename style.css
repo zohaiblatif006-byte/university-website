@@ -1,0 +1,80 @@
+body{
+    background-color: gainsboro;
+}
+nav{
+    background-color: navy;
+    color: aliceblue;
+}
+ul{
+    display: flex;
+    list-style: none;
+    gap: 50px;
+    justify-content: center;
+    align-items: center;
+}
+h2{
+    margin-right: 500px;
+}
+.banner{
+    background-color:aliceblue;
+     align-items: center;
+    background-image: url(assists/as.jpeg);
+    background-size: cover;
+    height: 450px;
+    width: 1350px;
+}
+h1{
+    font-size: xx-large;
+    margin-left: 500px;
+    padding-top: 200px;
+   
+}
+p{
+    margin-left: 500px;
+   
+}
+h3{
+    margin-left: 300px;
+    padding-top: 40px;
+    color:navy ;
+}
+.form{
+    background-color: white;
+    height: 200px;
+    width: 900px;
+    margin-right: 200px;
+    margin-bottom: 60px;
+  
+    border-radius: 3px;
+}
+.form2{
+    margin-left: 200px;
+    padding: 20px;
+    margin-bottom: 40px;
+}
+label{
+    margin-left: 100px;
+    padding: 10px;
+  
+}
+.bonus{
+    display: flex;
+}
+img{
+    width: 700px;
+    height: 400px;
+}
+button{
+    background-color: navy;
+    color:white;
+    margin-left: 70px;
+    border-radius: 8px;
+}  
+footer{
+    display: flex;
+    list-style: none;
+    gap: 50px;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+}
